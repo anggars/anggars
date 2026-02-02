@@ -1,9 +1,9 @@
-# Angga Rianto Sudrajat (Aritsu)
+# Angga Rianto Sudrajat (アリツ)
 
 <div align="center">
-  <marquee behavior="scroll" direction="left" scrollamount="8" width="100%">
-    <b>Informatics Student @ STT Cipasung (2022)</b> • <b>Mobile (Flutter)</b> • <b>Web (Next.js & SvelteKit)</b> • <b>Backend (FastAPI)</b> • <b>Native Engineering (Kotlin & Swift)</b> • <b>Math Rock (FACGCE)</b> • <b>Testing & Debugging</b>
-  </marquee>
+  <a href="https://git.io/typing-svg">
+    <img src="https://readme-typing-svg.demolab.com?font=Poppins&weight=600&size=24&duration=3000&pause=1000&color=FFFFFF&center=true&vCenter=true&width=550&lines=Informatics+Student+at+STT+Cipasung;Specializing+in+Mobile+%26+Web+Apps;Building+Personalify+%26+Sentimind;Always+Learning%2C+Always+Shipping." alt="Typing SVG" />
+  </a>
 </div>
 
 <br/>
