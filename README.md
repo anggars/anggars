@@ -1,14 +1,14 @@
 # Angga Rianto Sudrajat (Aritsu)
 
 <div align="center">
-  <marquee direction="left" scrollamount="8" width="100%">
+  <marquee behavior="scroll" direction="left" scrollamount="8" width="100%">
     <b>Informatics Student @ STT Cipasung (2022)</b> • <b>Mobile (Flutter)</b> • <b>Web (Next.js & SvelteKit)</b> • <b>Backend (FastAPI)</b> • <b>Native Engineering (Kotlin & Swift)</b> • <b>Math Rock (FACGCE)</b> • <b>Testing & Debugging</b>
   </marquee>
 </div>
 
 <br/>
 
-I'm a software engineer exploring the chaos of full-stack development. I don't claim to be a wizard—I just enjoy breaking things and rebuilding them until they work better than before. Currently focusing on bridging the gap between high-performance mobile UI and complex backend logic.
+I'm a software engineer exploring the chaos of full-stack development. I don't claim to be a wizard. I just enjoy breaking things and rebuilding them until they work better than before. Currently focusing on bridging the gap between high-performance mobile UI and complex backend logic.
 
 ---
 
@@ -24,31 +24,30 @@ I'm a software engineer exploring the chaos of full-stack development. I don't c
 ![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
 ![C#](https://img.shields.io/badge/C%23-239120?style=for-the-badge&logo=c-sharp&logoColor=white)
 
-**Mobile & Desktop**
+**Frameworks & UI**
 <br>
 ![Flutter](https://img.shields.io/badge/Flutter-02569B?style=for-the-badge&logo=flutter&logoColor=white)
-![Android Studio](https://img.shields.io/badge/Android_Studio-3DDC84?style=for-the-badge&logo=android-studio&logoColor=white)
-![Xcode](https://img.shields.io/badge/Xcode-147EFB?style=for-the-badge&logo=xcode&logoColor=white)
-![NetBeans](https://img.shields.io/badge/Java_Swing-1B6AC6?style=for-the-badge&logo=apache-netbeans&logoColor=white)
-
-**Web Frameworks**
-<br>
 ![Next JS](https://img.shields.io/badge/Next-black?style=for-the-badge&logo=next.js&logoColor=white)
+![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
 ![SvelteKit](https://img.shields.io/badge/SvelteKit-FF3E00?style=for-the-badge&logo=svelte&logoColor=white)
 ![TailwindCSS](https://img.shields.io/badge/Tailwind-38B2AC?style=for-the-badge&logo=tailwind-css&logoColor=white)
+![shadcn/ui](https://img.shields.io/badge/shadcn%2Fui-000000?style=for-the-badge&logo=shadcnui&logoColor=white)
 
-**Backend & Data**
+**Backend & Database**
 <br>
 ![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
-![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?style=for-the-badge&logo=supabase&logoColor=white)
 ![Postgres](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
-![ML.NET](https://img.shields.io/badge/ML.NET-512BD4?style=for-the-badge&logo=.net&logoColor=white)
+![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white)
+![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?style=for-the-badge&logo=supabase&logoColor=white)
+![Redis](https://img.shields.io/badge/Redis-DC382D?style=for-the-badge&logo=redis&logoColor=white)
+![Upstash](https://img.shields.io/badge/Upstash-00E9A3?style=for-the-badge&logo=upstash&logoColor=black)
 
-**AI & Tools**
+**AI, Mobile Native & Tools**
 <br>
 ![Scikit-Learn](https://img.shields.io/badge/scikit--learn-F7931E?style=for-the-badge&logo=scikit-learn&logoColor=white)
 ![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
-![HuggingFace](https://img.shields.io/badge/Hugging_Face-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black)
+![Android Studio](https://img.shields.io/badge/Android_Studio-3DDC84?style=for-the-badge&logo=android-studio&logoColor=white)
+![Xcode](https://img.shields.io/badge/Xcode-147EFB?style=for-the-badge&logo=xcode&logoColor=white)
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
 
 ---
@@ -58,7 +57,7 @@ I'm a software engineer exploring the chaos of full-stack development. I don't c
 #### 🎵 **[Personalify](https://github.com/anggars/personalify)** (Flutter & Next.js)
 A comprehensive Spotify statistics dashboard and music companion.
 - **Mobile:** Features real-time "Glassmorphism" UI using native integration (Kotlin/Swift) and seamless music tracking.
-- **Backend:** Handles OAuth2 session rotation and serves NLP-based sentiment analysis for track lyrics.
+- **Backend:** Handles OAuth2 session rotation using **Redis/Upstash** and serves NLP-based sentiment analysis for track lyrics.
 
 #### 🧠 **[Sentimind](https://github.com/anggars/sentimind)** (Python & AI)
 An AI profiler trained to predict MBTI personality types from text inputs.
